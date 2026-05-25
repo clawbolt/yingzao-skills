@@ -1,0 +1,3 @@
+display_name: "营造·定拟"
+short_description: "需求分析与规格定义"
+default_prompt: "使用定拟技能，帮我定义需求规格"

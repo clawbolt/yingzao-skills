@@ -1,0 +1,3 @@
+display_name: "营造·功程"
+short_description: "工时估算与性能度量"
+default_prompt: "使用功程技能，帮我估算工时"

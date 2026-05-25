@@ -1,0 +1,3 @@
+display_name: "营造·相地"
+short_description: "技术选型与可行性评估"
+default_prompt: "使用相地技能，帮我评估技术选型"

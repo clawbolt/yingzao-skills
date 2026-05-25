@@ -1,0 +1,3 @@
+display_name: "营造·养护"
+short_description: "代码审查与质量验证"
+default_prompt: "使用养护技能，帮我审查代码"
