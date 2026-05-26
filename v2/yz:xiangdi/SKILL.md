@@ -13,6 +13,10 @@ In the Yingzao Fashi, *xiangdi* is the very first act: surveying the land before
 
 This skill does not implement code. It surveys, evaluates, and documents decisions for later planning.
 
+## Bundled Reference
+
+Read `references/six-crafts-evaluation.md` when running a Standard or Deep evaluation, or whenever the options need explicit scoring. Use it for craft weights, scoring guidance, and the evaluation matrix. For Lightweight evaluations, keep the reference unloaded unless scoring is requested.
+
 ## Interaction Method
 
 Use the platform's blocking question tool when available (`request_user_input` in Codex). Otherwise, present numbered options in chat and wait for the user's reply before proceeding. Ask one question at a time.

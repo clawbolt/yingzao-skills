@@ -13,6 +13,10 @@ In the Yingzao Fashi, *digni* is the act of defining and specifying — determin
 
 This skill does not implement code. It explores, clarifies, and documents decisions for later implementation.
 
+## Bundled Reference
+
+Read `references/requirements-templates.md` before writing any requirements document. Use it to choose the right template for Lightweight, Standard, or Deep work. Do not duplicate the whole reference in conversation; load only the template depth needed for the current feature.
+
 ## Interaction Method
 
 Use the platform's blocking question tool when available (`request_user_input` in Codex). Otherwise, present numbered options in chat and wait for the user's reply before proceeding. Ask one question at a time. Prefer single-select multiple choice.

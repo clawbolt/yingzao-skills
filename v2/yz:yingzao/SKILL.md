@@ -11,6 +11,10 @@ In the Yingzao Fashi, *yingzao* is the act of construction itself — laying fou
 
 `yz:digni` defines **WHAT** to build. `yz:yingzao` builds it. `yz:yanghu` reviews it.
 
+## Bundled Reference
+
+Read `references/cai-grade-system.md` before changing code. Use it to classify the change, choose the minimum verification depth, and decide whether a follow-up `yz:yanghu` review is required. When the grade is uncertain, grade up.
+
 ## Input Document
 
 <work_input> #$ARGUMENTS </work_input>
@@ -47,12 +51,17 @@ This classification determines test depth, review requirements, and commit stand
    - If from a plan file: read the implementation units, dependencies, and test scenarios
    - If raw description: ask clarifying questions until the scope is clear
 
-2. **Scan the codebase** for:
+2. **Classify the cai-grade**
+   - Read `references/cai-grade-system.md`
+   - State the chosen grade and why before editing
+   - Use the grade to decide test depth and whether `yz:yanghu` is mandatory
+
+3. **Scan the codebase** for:
    - Existing patterns to follow (the Fashi principle: reuse before invent)
    - Related code that will be affected
    - Project conventions from `AGENTS.md`
 
-3. **Set up the branch:**
+4. **Set up the branch:**
    ```bash
    current_branch=$(git branch --show-current)
    default_branch=$(git symbolic-ref refs/remotes/origin/HEAD 2>/dev/null | sed 's@^refs/remotes/origin/@@')
@@ -62,7 +71,9 @@ This classification determines test depth, review requirements, and commit stand
    fi
    ```
 
-4. **Create a task list** from the plan or requirements
+5. **Create a task list** from the plan or requirements
+
+Do not edit files until the target, cai-grade, affected area, and verification command are known.
 
 ### Phase 2: Build (Structural Order)
 
@@ -103,6 +114,8 @@ After each structural step:
 - Grade 5-6: Happy path + basic error cases
 - Grade 7-8: Smoke test only
 
+If the repo has no obvious test command, inspect package scripts, build files, or project docs before deciding. If verification cannot be run, record exactly why and what manual checks were performed.
+
 ### Phase 4: Incremental Commits
 
 After each logical unit:
@@ -129,6 +142,7 @@ Before finalizing, run:
 - [ ] No console errors or warnings
 - [ ] Requirements from `yz:digni` are satisfied (check each R1, R2...)
 - [ ] Open questions were resolved during implementation
+- [ ] `git diff` was reviewed for unrelated changes, accidental debug code, and generated noise
 
 ### Phase 6: Ship or Review
 

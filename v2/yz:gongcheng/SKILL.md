@@ -9,6 +9,10 @@ description: "Estimate effort, set performance budgets, and measure engineering 
 
 In the Yingzao Fashi, *gongcheng* is the precise calculation of labor (功) and materials (料) for every construction task. The Fashi defines exactly how many worker-days it takes to carve a bracket, lay a foundation, or paint a ceiling — adjusted for season, material quality, and complexity. In software, this is estimation and measurement: quantifying effort, setting budgets, and tracking delivery.
 
+## Bundled Reference
+
+Read `references/calibration-guide.md` before producing a Standard or Deep estimate, whenever historical calibration is available, or whenever the user asks for confidence, timeline, sprint capacity, or performance budget. Use it for the three calibration rules, bias correction, and three-point estimates when history is missing.
+
 ## Estimation Target
 
 <estimation_target> #$ARGUMENTS </estimation_target>
@@ -59,9 +63,12 @@ Compare against past similar work:
 Take the estimation target and decompose it:
 
 1. **Read the source** — Plan file, requirements doc, or feature description
-2. **Identify implementation units** — Break into tasks a single developer could complete in 1-3 days
-3. **Grade each unit** — Apply Hard/Medium/Easy classification
-4. **Note dependencies** — Sequential or parallel execution opportunities
+2. **Load the calibration guide** — For Standard/Deep estimates, read `references/calibration-guide.md` before assigning ranges
+3. **Identify implementation units** — Break into tasks a single developer could complete in 1-3 days
+4. **Grade each unit** — Apply Hard/Medium/Easy classification
+5. **Note dependencies** — Sequential or parallel execution opportunities
+
+If the source is a repo task, inspect nearby code and tests before estimating. Do not estimate from prose alone when the codebase is available.
 
 ### Phase 2: Estimate Each Unit
 
@@ -85,6 +92,12 @@ Seasonal: Familiar (×0.8) = 3.6
 Range: 3-5 developer-days
 ```
 
+Use three-point estimation when there is no useful history:
+
+```
+Expected = (optimistic + 4 * most_likely + pessimistic) / 6
+```
+
 ### Phase 3: Aggregate & Present
 
 Sum the estimates into a total range:
@@ -106,6 +119,11 @@ Sum the estimates into a total range:
 **Risk Multiplier:** ×<1.0-1.5> (applied if: <reason>)
 
 **Calendar Estimate:** <weeks> with <team-size> developers
+
+**Calibration Notes:**
+- Historical comparison: <similar completed work or "none found">
+- Confidence driver: <main reason confidence is high/medium/low>
+- Revisit trigger: <when to re-estimate>
 ```
 
 ### Phase 4: Set Performance Budgets (Optional)

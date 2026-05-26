@@ -11,6 +11,10 @@ In the Yingzao Fashi, *jiangzuo* refers to the thirteen specialized crafts — e
 
 This skill is about **designing** components. For **implementing** them, use `yz:yingzao`.
 
+## Bundled Reference
+
+Read `references/five-crafts-methods.md` when choosing or validating a component design method. Use it to map the target to Panel, Railing, Partition, Shrine, or Ceiling method and to apply the method-specific checks before finalizing the design.
+
 ## Design Target
 
 <design_target> #$ARGUMENTS </design_target>

@@ -11,6 +11,10 @@ In the Yingzao Fashi, *yanghu* is the practice of maintenance and quality verifi
 
 `yz:yingzao` builds the feature. `yz:yanghu` verifies it's built to standard.
 
+## Bundled Reference
+
+Read `references/inspection-checklists.md` before starting Phase 2. Use it as the concrete checklist for the four inspections. For Grade 1-4 changes, cover every inspection explicitly. For Grade 5-8 changes, use the checklist to spot-check the relevant risks.
+
 ## Review Target
 
 <review_target> #$ARGUMENTS </review_target>
@@ -79,6 +83,12 @@ Determine what to review:
 - If files: read them directly
 - If 'latest': check the most recent branch or uncommitted changes
 
+Always gather the actual diff before judging:
+- Check `git status --short`
+- Identify the base branch when reviewing a branch or PR
+- Read changed files around the touched lines, not just the diff hunk
+- Search for tests or callers affected by the change
+
 Determine the cai-grade:
 - Grade 1-2 (core): Run all four inspections thoroughly
 - Grade 3-4 (standard): Run all four inspections, lighter on the fourth
@@ -91,6 +101,12 @@ Execute the four inspections in order. Record findings with:
 - Location: file path and line number
 - Description: what's wrong and why it matters
 - Suggestion: concrete fix or direction
+
+Review stance:
+- Lead with actionable defects, ordered by severity
+- Do not list style preferences unless they affect correctness, maintainability, or project conventions
+- If no issues are found, say so clearly and name any verification gap that remains
+- Prefer exact local file references with line numbers
 
 ### Phase 3: Synthesize Findings
 
