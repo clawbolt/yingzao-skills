@@ -1,3 +1,4 @@
-display_name: "营造·匠作"
-short_description: "组件设计与接口工艺"
-default_prompt: "使用匠作技能，帮我设计组件"
+interface:
+  display_name: "营造·匠作"
+  short_description: "Design reusable components, APIs, and contracts"
+  default_prompt: "Use $yz:jiangzuo to design a reusable component, API, SDK, or interface contract."

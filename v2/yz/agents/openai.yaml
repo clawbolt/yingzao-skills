@@ -1,0 +1,4 @@
+interface:
+  display_name: "营造·总路由"
+  short_description: "Route Yingzao requests to the right v2 workflow skill"
+  default_prompt: "Use $yz to route my Yingzao workflow request to the right yz:* skill."

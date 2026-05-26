@@ -1,3 +1,4 @@
-display_name: "营造·定拟"
-short_description: "需求分析与规格定义"
-default_prompt: "使用定拟技能，帮我定义需求规格"
+interface:
+  display_name: "营造·定拟"
+  short_description: "Define requirements, scope, and success criteria"
+  default_prompt: "Use $yz:digni to define requirements, scope, success criteria, and handoff-ready specs."

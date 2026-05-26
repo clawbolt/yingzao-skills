@@ -26,6 +26,7 @@ yingzao/
 │   ├── yingzao-tuyang/      # 图样 — API文档
 │   └── yingzao-dengdi/      # 等第 — 质量门禁
 ├── v2/                      # v2: 工作流流水线（6个衔接技能）
+│   ├── yz/                  # 总路由 — 自动选择 v2 技能
 │   ├── yz:xiangdi/          # 相地 — 技术选型
 │   ├── yz:digni/            # 定拟 — 需求定义
 │   ├── yz:yingzao/          # 营造 — 执行实现
@@ -35,6 +36,10 @@ yingzao/
 ├── GUIDE.md                 # 完整总纲
 └── README.md
 ```
+
+## v2 快速入口
+
+如果不确定该用哪个 v2 技能，先用 `yz`。它会把请求路由到 `yz:xiangdi`、`yz:digni`、`yz:gongcheng`、`yz:yingzao`、`yz:yanghu` 或 `yz:jiangzuo`。
 
 ## 核心隐喻
 

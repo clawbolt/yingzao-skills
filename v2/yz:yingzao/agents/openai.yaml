@@ -1,3 +1,4 @@
-display_name: "营造·营造"
-short_description: "执行实现与功能交付"
-default_prompt: "使用营造技能，帮我实现功能"
+interface:
+  display_name: "营造·营造"
+  short_description: "Implement features and fixes with verification"
+  default_prompt: "Use $yz:yingzao to implement a feature, bug fix, or requirements document with tests."
